@@ -1,6 +1,17 @@
 # PixelCraft
 
-**PixelCraft** is an offline-first Android typography, vector graphics, and photo composition studio built with **Kotlin**, **Jetpack Compose**, and **Material 3**.
+Offline-first Android typography, vector shape & photo composition studio —
+Kotlin, Jetpack Compose, Material 3.
+
+| Home workspace | Editor canvas |
+| --- | --- |
+| ![Home workspace](docs/screenshots/home.png) | ![Editor canvas](docs/screenshots/editor.png) |
+| ![Typography](docs/screenshots/typography.png) | ![Export](docs/screenshots/export.png) |
+
+**Built solo, end to end:** MVVM + clean layering, 69 JVM unit tests,
+GitHub Actions CI (unit test + lint + assembleDebug on every push/PR),
+R8-minified signed release APK/AAB, minSdk 28 / targetSdk 35.
+Architecture notes: [`docs/architecture.md`](docs/architecture.md).
 
 ## Features
 
