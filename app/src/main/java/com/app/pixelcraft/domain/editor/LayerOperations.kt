@@ -3,7 +3,6 @@ package com.app.pixelcraft.domain.editor
 import com.app.pixelcraft.data.model.Layer
 import com.app.pixelcraft.data.model.LayerType
 import com.app.pixelcraft.data.model.StrokePosition
-import com.app.pixelcraft.presentation.AlignmentAction
 import java.util.UUID
 
 /**
