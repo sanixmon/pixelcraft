@@ -12,14 +12,7 @@ import com.app.pixelcraft.data.model.ProjectSummary
 import com.app.pixelcraft.data.model.SavedLayerStyle
 import com.app.pixelcraft.domain.ExportOptions
 
-enum class AlignmentAction {
-    CENTER_HORIZONTAL,
-    CENTER_VERTICAL,
-    ALIGN_LEFT,
-    ALIGN_RIGHT,
-    ALIGN_TOP,
-    ALIGN_BOTTOM
-}
+typealias AlignmentAction = com.app.pixelcraft.domain.editor.AlignmentAction
 
 enum class ActiveSubTool {
     NONE,
